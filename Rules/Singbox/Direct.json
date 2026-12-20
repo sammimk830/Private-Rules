@@ -8,8 +8,8 @@
     },
     {
       "domain": [
-        "hkovpn.cloudnifier.com",
-        "hksslvpn.cloudnifier.com"
+        "hkovpn.ledgerb.io",
+        "hksslvpn.ledgerb.io"
       ],
       "domain_regex": [
         "(?i)^.+\\.gftgrouphk\\.com$"
