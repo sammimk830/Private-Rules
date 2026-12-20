@@ -1,5 +1,5 @@
 DEST-PORT,7680
-DOMAIN,hkovpn.cloudnifier.com
-DOMAIN,hksslvpn.cloudnifier.com
+DOMAIN,hkovpn.ledgerb.io
+DOMAIN,hksslvpn.ledgerb.io
 DOMAIN-WILDCARD,*.gftgrouphk.com
 
