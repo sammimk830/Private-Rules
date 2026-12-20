@@ -1,10 +1,5 @@
 payload:
-  - DOMAIN-SUFFIX,cn
-  - DOMAIN,hkovpn.cloudnifier.com
-  - DOMAIN,hksslvpn.cloudnifier.com
-  - DOMAIN-SUFFIX,galaxyappstore.com
-  - DOMAIN,adfs.gftgrouphk.com
-  - DOMAIN,test365.gftgrouphk.com
-  - DOMAIN,tanx.com
   - DST-PORT,7680
-  - DOMAIN-SUFFIX,doh.pub
+  - DOMAIN,hkovpn.ledgerb.io
+  - DOMAIN,hksslvpn.ledgerb.io
+  - DOMAIN-WILDCARD,*.gftgrouphk.com
