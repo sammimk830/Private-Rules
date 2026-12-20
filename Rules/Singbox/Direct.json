@@ -1,14 +1,19 @@
 {
-    "version": 1,
-    "rules": [
-        {
-            "domain_suffix": [
-                "cn"
-            ],
-            "domain":[
-                "hkovpn.ledgerb.io",
-                "hksslvpn.ledgerb.io"
-            ]
-        }
-    ]
+  "version": 3,
+  "rules": [
+    {
+      "port": [
+        7680
+      ]
+    },
+    {
+      "domain": [
+        "hkovpn.cloudnifier.com",
+        "hksslvpn.cloudnifier.com"
+      ],
+      "domain_regex": [
+        "(?i)^.+\\.gftgrouphk\\.com$"
+      ]
+    }
+  ]
 }
